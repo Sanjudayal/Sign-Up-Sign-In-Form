@@ -14,7 +14,7 @@ The project allows users to switch between the Sign Up and Sign In forms dynamic
 
 ## 📸 Preview
 
-![Sign Up / Sign In Form](images/screenshot.png)
+![Sign Up / Sign In Form](images/Screenshot.png)
 
 ---
 
