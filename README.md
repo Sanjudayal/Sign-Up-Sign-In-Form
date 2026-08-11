@@ -111,3 +111,5 @@ While building this project, I practiced how to:
 **Sanju Dayal**
 
 GitHub: https://github.com/sanjudayal
+
+LinkedIn: https://linkedin.com/in/sanjudayal
